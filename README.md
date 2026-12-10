@@ -9,6 +9,7 @@ C++ algorithm and data-structure practice, C programming fundamentals, and occas
 本仓库不仅归档题解，也维护长期学习路线与进步记录：
 
 - [学习路线与教学约定](docs/learning-plan.md)：C 语言、C++ 算法、数学三条训练线，以及选题、提示、Review 和迭代方式。
+- [C 语言练习路线与选题标准](docs/c-practice-roadmap.md)：明确 C 语言题目如何筛选、如何控制难度，以及怎样连接到 MCU 工程。
 - [当前进度与掌握情况](docs/progress.md)：已完成、正在学习、待复习和下一步任务。
 - [学习日志](docs/learning-log.md)：记录每次练习暴露的问题、复盘结论和课程调整。
 
@@ -26,7 +27,9 @@ C++ algorithm and data-structure practice, C programming fundamentals, and occas
 
 ## C 语言练习（Dotcpp）
 
+- [C 语言练习路线与选题标准](docs/c-practice-roadmap.md) — 题目筛选、难度校准、C 语言能力路线和 MCU 工程迁移原则。
 - [2240. 删除数组零元素（CompactIntegers）](c_practice/2240_compact_integers.c) — 数组原地压缩、双下标、数组传参和返回有效长度；用户反馈 Dotcpp 在线提交通过（2026-11-20）。本题在教师分步引导后完成，独立复写待验证。
+- [1126. C语言训练-字符串正反连接](https://www.dotcpp.com/oj/problem1126.html) — 当前练习中；已完成正序/逆序遍历思路的代码 Review，尚未确认在线提交通过；下一步要真正构造结果字符串并写入结束符。
 - [进度与薄弱点](docs/progress.md) — 按实际表现动态安排后续训练。
 
 ## 算法目录
