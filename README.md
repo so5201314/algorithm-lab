@@ -29,7 +29,7 @@ C++ algorithm and data-structure practice, C programming fundamentals, and occas
 
 - [C 语言练习路线与选题标准](docs/c-practice-roadmap.md) — 题目筛选、难度校准、C 语言能力路线和 MCU 工程迁移原则。
 - [2240. 删除数组零元素（CompactIntegers）](c_practice/2240_compact_integers.c) — 数组原地压缩、双下标、数组传参和返回有效长度；用户反馈 Dotcpp 在线提交通过（2026-11-20）。本题在教师分步引导后完成，独立复写待验证。
-- [1126. C语言训练-字符串正反连接](https://www.dotcpp.com/oj/problem1126.html) — 当前练习中；已完成正序/逆序遍历思路的代码 Review，尚未确认在线提交通过；下一步要真正构造结果字符串并写入结束符。
+- [1126. C语言训练-字符串正反连接](https://www.dotcpp.com/oj/problem1126.html) — 用户于 2026-12-10 确认已完成；在线提交状态未单独确认。作为字符串数组、下标和结束符的基础练习归档，不再列为当前任务。
 - [进度与薄弱点](docs/progress.md) — 按实际表现动态安排后续训练。
 
 ## 算法目录
